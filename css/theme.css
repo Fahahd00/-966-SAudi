@@ -1,0 +1,57 @@
+:root {
+    /* الوضع النهاري */
+    --primary-bg: #ffffff;
+    --secondary-bg: #f5f5f5;
+    --text-primary: #1a1a1a;
+    --text-secondary: #4a4a4a;
+    --accent-gold: #ffd700;
+    --accent-red: #ff3333;
+    --card-bg: rgba(255, 255, 255, 0.9);
+    --card-border: rgba(0, 0, 0, 0.1);
+    --nav-bg: rgba(255, 255, 255, 0.95);
+    --shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    --glow-primary: 0 0 20px rgba(255, 215, 0, 0.2);
+    --glow-accent: 0 0 30px rgba(255, 51, 51, 0.2);
+    
+    /* قياسات ثابتة */
+    --header-height: 70px;
+    --border-radius-sm: 8px;
+    --border-radius-md: 12px;
+    --border-radius-lg: 20px;
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 2rem;
+    --spacing-lg: 3rem;
+    --container-width: 1200px;
+    
+    /* الانتقالات */
+    --transition-fast: 0.3s ease;
+    --transition-normal: 0.5s ease;
+    --transition-slow: 0.8s ease;
+}
+
+/* الوضع الليلي */
+[data-theme="dark"] {
+    --primary-bg: #0a0a0a;
+    --secondary-bg: #1a1a1a;
+    --text-primary: #ffffff;
+    --text-secondary: #cccccc;
+    --card-bg: rgba(26, 26, 26, 0.9);
+    --card-border: rgba(255, 255, 255, 0.1);
+    --nav-bg: rgba(10, 10, 10, 0.95);
+    --shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* وسائط متعددة - الوضع المظلم التلقائي */
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+        --primary-bg: #0a0a0a;
+        --secondary-bg: #1a1a1a;
+        --text-primary: #ffffff;
+        --text-secondary: #cccccc;
+        --card-bg: rgba(26, 26, 26, 0.9);
+        --card-border: rgba(255, 255, 255, 0.1);
+        --nav-bg: rgba(10, 10, 10, 0.95);
+        --shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    }
+}

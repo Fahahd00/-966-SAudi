@@ -1,0 +1,106 @@
+/* تنسيقات الفوتر */
+.footer {
+    background: linear-gradient(to bottom, rgba(0,0,0,0.8), rgba(0,0,0,0.95));
+    padding: 3rem 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.footer-divider {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    max-width: 500px;
+    height: 2px;
+    background: linear-gradient(to right, 
+        transparent,
+        rgba(255, 215, 0, 0.1),
+        rgba(255, 215, 0, 0.3),
+        rgba(255, 215, 0, 0.1),
+        transparent
+    );
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.footer-text {
+    font-size: 1.2rem;
+    color: var(--text-primary);
+    font-weight: 500;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.2);
+    padding: 0.5rem 1rem;
+    border-radius: 30px;
+    background: linear-gradient(145deg, 
+        rgba(26,26,26,0.5), 
+        rgba(10,10,10,0.5)
+    );
+}
+
+.footer-separator {
+    width: 50px;
+    height: 2px;
+    background: linear-gradient(to right, 
+        transparent,
+        var(--accent-gold),
+        transparent
+    );
+}
+
+.copyright {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    padding: 0.8rem 2rem;
+    border-radius: 20px;
+    background: linear-gradient(145deg, 
+        rgba(26,26,26,0.3), 
+        rgba(10,10,10,0.3)
+    );
+    position: relative;
+    display: inline-block;
+}
+
+.copyright::before,
+.copyright::after {
+    content: '•';
+    color: var(--accent-gold);
+    margin: 0 1rem;
+    opacity: 0.5;
+}
+
+/* تحسينات للموبايل */
+@media (max-width: 768px) {
+    .footer {
+        padding: 2rem 1rem;
+    }
+    
+    .footer-text {
+        font-size: 1.1rem;
+        padding: 0.4rem 0.8rem;
+    }
+    
+    .copyright {
+        font-size: 0.9rem;
+        padding: 0.6rem 1rem;
+    }
+    
+    .copyright::before,
+    .copyright::after {
+        margin: 0 0.5rem;
+    }
+    
+    .footer-divider {
+        width: 90%;
+    }
+}
